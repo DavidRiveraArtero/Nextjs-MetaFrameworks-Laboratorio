@@ -1,0 +1,29 @@
+{
+  "name": "nextjs-examples",
+  "version": "1.0.0",
+  "description": "Nextjs examples",
+  "type": "module",
+  "imports": {
+    "#*": "./src/*"
+  },
+  "scripts": {
+    "start": "next dev -p 3031",
+    "start:api-server": "pnpm --dir api-server/ start",
+    "build": "next build",
+    "start:prod": "next start -p 8080"
+  },
+  "author": "Lemoncode",
+  "license": "MIT",
+  "dependencies": {
+    "next": "^16.5.2",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "sass": "^1.109.0",
+    "typescript": "6.0.3"
+  }
+}
